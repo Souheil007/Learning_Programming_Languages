@@ -1,0 +1,3 @@
+Start first learning using
+1. Learn Go with tests : https://quii.gitbook.io/learn-go-with-tests
+1.1 For Dependancy Injection use : https://dev.to/leapcell/go-dependency-injection-a-journey-from-beginner-to-expert-1ddf
